@@ -1,0 +1,5 @@
+# Puzzle inputs and examples stay local (AoC asks not to share them)
+*.txt
+
+.DS_Store
+__pycache__/
